@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://fabiovazdeabreu.github.io/sitemap.xml
+
